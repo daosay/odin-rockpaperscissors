@@ -11,7 +11,9 @@ function getComputerChoice() {
     }
 }
 console.log(getComputerChoice());
-/* function getHumanChoice() {
-    return prompt("Type in your choice. Rock, Paper, or Scissors.");
+
+function getHumanChoice() {
+    const humanChoice = prompt("Type in your choice. Rock, Paper, or Scissors.");
+    return humanChoice.toLowerCase();
 }
-console.log(getHumanChoice()); */
+console.log(getHumanChoice());
