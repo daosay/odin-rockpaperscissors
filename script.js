@@ -1,5 +1,3 @@
-function playGame(){
-
     let computerScore = 0;
     let humanScore = 0;
 
@@ -32,63 +30,81 @@ function playGame(){
                 console.log("Rock ties with Rock! Stalemate!");
                 console.log(`Computer Score = ${computerScore}`);
                 console.log(`Human Score = ${humanScore}`);
+                console.log(`\n\n`);
                 break;
 
             case computerChoice === "Rock" && humanChoice === "Paper":
                 console.log("Paper beats Rock! You Win!");
                 console.log(`Computer Score = ${computerScore}`);
                 console.log(`Human Score = ${++humanScore}`);
+                console.log(`\n\n`);
                 break;    
 
             case computerChoice === "Rock" && humanChoice === "Scissors":
                 console.log("Rock beats Scissors! You Lose!");
                 console.log(`Computer Score = ${++computerScore}`);
                 console.log(`Human Score = ${humanScore}`);
+                console.log(`\n\n`);
                 break;
 
             case computerChoice === "Paper" && humanChoice === "Rock":
                 console.log("Paper beats Rock! You Lose!");
                 console.log(`Computer Score = ${++computerScore}`);
                 console.log(`Human Score = ${humanScore}`);
+                console.log(`\n\n`);
                 break;    
 
             case computerChoice === "Paper" && humanChoice === "Paper":
                 console.log("Paper ties with Paper! Stalemate!");
                 console.log(`Computer Score = ${computerScore}`);
                 console.log(`Human Score = ${humanScore}`);
+                console.log(`\n\n`);
                 break;
 
             case computerChoice === "Paper" && humanChoice === "Scissors":
                 console.log("Scissors beats Paper! You Win!");
                 console.log(`Computer Score = ${computerScore}`);
                 console.log(`Human Score = ${++humanScore}`);
+                console.log(`\n\n`);
                 break;
 
             case computerChoice === "Scissors" && humanChoice === "Rock":
                 console.log("Rock beats Scissors! You Win!");
                 console.log(`Computer Score = ${computerScore}`);
                 console.log(`Human Score = ${++humanScore}`);
+                console.log(`\n\n`);
                 break;
 
             case computerChoice === "Scissors" && humanChoice === "Paper":
                 console.log("Scissors beats Paper! You Lose!");
                 console.log(`Computer Score = ${++computerScore}`);
                 console.log(`Human Score = ${humanScore}`);
+                console.log(`\n\n`);
                 break;    
 
             case computerChoice === "Scissors" && humanChoice === "Scissors":
                 console.log("Scissors ties with Scissors! Stalemate!");
                 console.log(`Computer Score = ${computerScore}`);
                 console.log(`Human Score = ${humanScore}`);
+                console.log(`\n\n`);
                 break;    
 
             default:
                 break;
         }
-
     }
 
-    playRound(getComputerChoice(), getHumanChoice());    
+    const btnRock = document.querySelector(".button.rock");
+    const btnPaper = document.querySelector(".button.paper");
+    const btnScissors = document.querySelector(".button.scissors");
+
+    btnRock.addEventListener("click", () => {playRound(getComputerChoice(), "Rock");});
+    btnPaper.addEventListener("click", () => {playRound(getComputerChoice(), "Paper");});
+    btnScissors.addEventListener("click", () => {playRound(getComputerChoice(), "Scissors");});
+    
+    
+
+  /*   playRound(getComputerChoice(), getHumanChoice());  */   
     
     /* switch(true) {
         case computerScore > humanScore:
@@ -104,7 +120,3 @@ function playGame(){
             break;
     } */
     
-}
-
-playGame();
-console.log("End of Line...");
