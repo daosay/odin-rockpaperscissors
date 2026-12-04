@@ -88,11 +88,9 @@ function playGame(){
 
     }
 
-    for (let i = 0; i < 5; i++) {
-        playRound(getComputerChoice(), getHumanChoice());    
-    }
-
-    switch(true) {
+    playRound(getComputerChoice(), getHumanChoice());    
+    
+    /* switch(true) {
         case computerScore > humanScore:
             console.log("The rise of the machine! You have lost to the computer. Run away in defeat, puny human!");
             break;
@@ -104,7 +102,7 @@ function playGame(){
         case computerScore === humanScore:
             console.log("A tie? A STALEMATE? Now we will never know which is superior, man or machine?");
             break;
-    }
+    } */
     
 }
 
