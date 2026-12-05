@@ -23,22 +23,30 @@ body {
 }
 
 .container,
-.display {
-    border: 3px solid black;
+.display,
+.display2 {
+    border: 3px solid blueviolet;
     border-radius: 12px;
-    background-color: darkslategray;
+    background-color: #101010;
     padding: 16px;
     color: lightgray;
     white-space: pre-wrap;
 }
 
 .container {
+    background-color: darkslategray;
     display: flex;
     gap: 16px;
     margin-bottom: 30px;
 }
 
 .display {
-    width: 300px;
+    width: 360px;
+    height: 160px;
+    margin-bottom: 30px;
+}
+
+.display2 {
+    width: 360px;
     height: 160px;
 }
